@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="module">
+        import cEmpresa from "./dist/controllers/Cl_cEmpresa.js";
+        new cEmpresa();
+    </script>
+    <div id="body">
+        <section id="empleado" hidden>
+            <div>
+                <h5>Agregar Empleado</h5>
+            </div>
+            <div>
+                <label>Nombre:
+                    <input type="text" id="empleado_inNombre" placeholder="Nombre del Empleado">
+                </label>
+            </div>
+            <div>
+                <label>Sexo:
+                    <input type="text" id="empleado_inSexo" placeholder="M / F">
+                </label>
+            </div>
+                <button id="empleado_btAceptar">Aceptar</button>
+                <button id="empleado_btCancelar">Cancelar</button>
+            </div>
+        </section>
+        <section>
+        <hr>
+        <div>
+            <button id="body_btAgregarEmpleado">Agregar Empleado</button>  
+        </div>
+        <div>
+            Cantidad de hombres que trabajan en la empresa: <span id="body_lblCantidadHombres"></span>
+        </div>
+        <div>
+            Porcentaje de mujeres que trabajan en la empresa: <span id="body_lblPrctMujeres"></span>%
+        </div>
+        </section>
+    </body>
+</html>
